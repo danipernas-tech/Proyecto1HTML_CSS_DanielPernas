@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portafolio personal de Daniel Pernas, estudiante de DAM y Data Analyst." />
+    <meta name="author" content="Daniel Pernas" />
+    <meta name="keywords" content="DAM, Data Analyst, Python, SQL, Java, Portafolio, Daniel Pernas" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Daniel Pernas — Portafolio</title>
+  </head>
+  <body>
+
+    <!-- HEADER -->
+    <header>
+      <h1>Daniel Pernas</h1>
+      <nav>
+        <ul>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#portafolio">Proyectos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- HERO -->
+      <section id="hero">
+          <img src="./assets/profile.jpg" alt="Foto de perfil de Daniel Pernas" />
+        <h2>Estudiante de DAM · Data · Mediaset España</h2>
+        <p>Estudiante DAM y trabjando con software 3D.</p>
+        <div class="hero-btns">
+          <a href="#portafolio" class="btn-primary">Ver proyectos</a>
+          <a href="#contacto" class="btn-outline">Contactar</a>
+        </div>
+      </section>
+
+      <!-- SOBRE MÍ -->
+      <section id="sobre-mi">
+        <h2>Sobre mí</h2>
+        <div class="sobre-mi-contenido">
+          <div class="sobre-mi-texto">
+            <p>
+              Soy Daniel, estudiante de primer año de
+              <strong>Desarrollo de Aplicaciones Multiplataforma (DAM)</strong>
+              compaginando los estudios con el trabajo a jornada completa.
+            </p>
+            <p>
+              Trabajo en <strong>Mediaset España</strong> como especialista en software 3D,
+              desarrollando realidad aumentada para informativos en directo.
+            </p>
+            <p>
+              Mis asignaturas favoritas son <strong>Python y Bases de Datos</strong>.
+              Mi objetivo es trabajar en una consultora de datos.
+              Fuera del ordenador, entreno para el <strong>IronMan 70.3</strong>.
+            </p>
+          </div>
+          <div class="sobre-mi-skills">
+            <h3>Habilidades</h3>
+            <ul>
+              <li>Python</li>
+              <li>SQL</li>
+              <li>Java</li>
+              <li>HTML + CSS</li>
+              <li>Modelo E-R</li>
+              <li>Realidad Aumentada</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PORTAFOLIO -->
+      <section id="portafolio">
+        <h2>Proyectos</h2>
+        <p class="nota">
+          Pulso es un proyecto real. Los tres siguientes son proyectos conceptuales.
+        </p>
+        <div class="proyectos-grid">
+
+          <article class="proyecto">
+            <h3>Pulso</h3>
+            <p class="proyecto-tipo">Proyecto real · IA + Finanzas</p>
+            <p>Startup de IA que conecta datos financieros, de salud y hábitos para generar insights personales. La landing page está en producción.</p>
+            <p class="techs">HTML · CSS · JavaScript · IA</p>
+          </article>
+
+          <article class="proyecto">
+            <h3>Training Analytics</h3>
+            <p class="proyecto-tipo">Conceptual · Python</p>
+            <p>Dashboard de análisis de entrenamiento con datos de Garmin y Strava. Visualiza progresión de volumen y zonas de frecuencia cardíaca.</p>
+            <p class="techs">Python · pandas · matplotlib</p>
+            <p class="concepto">Proyecto conceptual</p>
+          </article>
+
+          <article class="proyecto">
+            <h3>MediaDB</h3>
+            <p class="proyecto-tipo">Conceptual · SQL</p>
+            <p>Base de datos para gestión de activos de producción televisiva. Inspirado en los flujos de trabajo de Mediaset España.</p>
+            <p>SQL · Modelo E-R · PostgreSQL</p>
+            <p class="concepto">Proyecto conceptual</p>
+          </article>
+
+          <article class="proyecto">
+            <h3>ConsultaData</h3>
+            <p class="proyecto-tipo">Conceptual · Python</p>
+            <p>Herramienta en Python para análisis exploratorio de datasets. Genera estadísticas descriptivas y detecta valores nulos automáticamente.</p>
+            <p class="techs">Python · pandas · CLI</p>
+            <p class="concepto">Proyecto conceptual</p>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- CONTACTO -->
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <div class="contacto-contenido">
+          <div class="contacto-info">
+            <p>Si quieres hablar de proyectos o simplemente conectar, escríbeme.</p>
+            <p><a href="https://www.linkedin.com/in/dani-pernas-b96255208/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+          </div>
+          <form class="contacto-form">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="tu@email.com" />
+
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje..."></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>Daniel Pernas</p>
+      <a href="https://www.linkedin.com/in/dani-pernas-b96255208/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+    </footer>
+
+  </body>
+</html>

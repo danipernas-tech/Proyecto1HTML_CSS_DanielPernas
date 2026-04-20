@@ -1,0 +1,305 @@
+/* ============================================================
+   DANIEL PERNAS — PORTAFOLIO
+   styles.css
+   ============================================================ */
+
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+}
+
+
+/* VARIABLES */
+:root {
+  --azul: #3B82F6;
+  --negro: #0F172A;
+  --gris: #64748B;
+  --gris-claro: #E2E8F0;
+  --fondo: #F8FAFC;
+  --blanco: #FFFFFF;
+  --spacing: 20px;
+}
+
+
+/* BASE */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: var(--fondo);
+  color: var(--negro);
+  line-height: 1.6;
+}
+
+h2 {
+  font-size: 26px;
+  margin-bottom: 24px;
+  color: var(--negro);
+}
+
+p {
+  color: var(--gris);
+  margin-bottom: 12px;
+}
+
+a:hover {
+  color: var(--azul);
+}
+
+strong {
+  color: var(--negro);
+}
+
+section {
+  padding: 60px 40px;
+}
+
+
+/* HEADER */
+header {
+  background-color: var(--negro);
+  color: var(--blanco);
+  padding: var(--spacing) 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+header h1 {
+  font-size: 20px;
+  color: var(--blanco);
+}
+
+header ul {
+  display: flex;
+  gap: var(--spacing);
+}
+
+header a {
+  color: var(--gris-claro);
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+header a:hover {
+  color: var(--azul);
+}
+
+
+/* HERO */
+#hero img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border-radius: 50%;
+
+}
+
+#hero {
+  background-color: var(--negro);
+  color: var(--blanco);
+  text-align: center;
+  padding: 80px 40px;
+}
+
+#hero h2 {
+  color: var(--blanco);
+  margin-bottom: 16px;
+}
+
+#hero p {
+  color: var(--gris-claro);
+  max-width: 500px;
+  margin: 0 auto 32px;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.btn-primary {
+  background-color: var(--azul);
+  color: var(--blanco);
+  padding: 12px 24px;
+  border-radius: 6px;
+}
+
+.btn-outline {
+  border: 1px solid var(--blanco);
+  color: var(--blanco);
+  padding: 12px 24px;
+  border-radius: 6px;
+}
+
+
+/* SOBRE MÍ */
+#sobre-mi {
+  background-color: var(--blanco);
+  display: flex;
+  gap: 40px;
+}
+
+#sobre-mi p {
+  margin-bottom: 12px;
+}
+
+.skills ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 180px;
+}
+
+.skills li {
+  color: #1D4ED8;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+
+/* PORTAFOLIO */
+#portafolio {
+  background-color: var(--fondo);
+}
+
+#portafolio > p {
+  margin-bottom: 24px;
+  font-size: 14px;
+  border-left: 3px solid var(--azul);
+  padding-left: 10px;
+}
+
+.proyectos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing);
+}
+
+.proyecto {
+  background-color: var(--blanco);
+  border: 1px solid var(--gris-claro);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.proyecto:first-child {
+  grid-column: 1 / -1;
+  background-color: var(--negro);
+}
+
+.proyecto:first-child h3,
+.proyecto:first-child p {
+  color: var(--blanco);
+}
+
+.proyecto h3 {
+  margin-bottom: 8px;
+}
+
+.proyecto a {
+  color: var(--azul);
+  font-size: 14px;
+}
+
+
+/* CONTACTO */
+#contacto {
+  background-color: var(--blanco);
+  display: flex;
+  gap: 40px;
+}
+
+form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+form label {
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--negro);
+}
+
+form input,
+form textarea {
+  padding: 10px;
+  border: 1px solid var(--gris-claro);
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: var(--azul);
+}
+
+form button {
+  background-color: var(--azul);
+  color: var(--blanco);
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+
+/* FOOTER */
+footer {
+  background-color: var(--negro);
+  color: var(--gris-claro);
+  text-align: center;
+  padding: var(--spacing);
+  font-size: 13px;
+}
+
+
+/* MEDIA QUERIES */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  #sobre-mi {
+    flex-direction: column;
+  }
+
+  .proyectos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .proyecto:first-child {
+    grid-column: 1;
+  }
+
+  #contacto {
+    flex-direction: column;
+  }
+}
